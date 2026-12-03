@@ -4,7 +4,7 @@ I’m a Pittsburgh-based engineer with **18+ years** building web platforms that
 
 I am the owner of [Crash Loop Systems](https://www.crashloopsystems.com)
 
-💡 **Currently building:** [CadentOps](https://www.cadentops.com/) — a modern SaaS platform, powered by **Angular 21**, **NestJS**, and **TypeORM**.  
+💡 **Currently building:** [CadentOps](http://www.cadentops.com/) — a modern SaaS platform, powered by **Angular 21**, **NestJS**, and **TypeORM**.  
 
 🧠 **Tech stack passions:**  
 TypeScript • Angular • NestJS • Node.js • RxJS • PostgreSQL • Docker • OpenShift • CI/CD  
