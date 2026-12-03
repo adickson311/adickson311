@@ -1,4 +1,4 @@
-# 🚀 Andre Dickson — Principal Engineer / Founder @ Dexios Software  
+# 🚀 Andre Dickson — Principal Engineer / Founder @ Crash Loop Systems
 
 I’m a Pittsburgh-based engineer with **18+ years** building web platforms that blend **elegant front-end design** with **industrial-strength back-end architecture**.  
 
